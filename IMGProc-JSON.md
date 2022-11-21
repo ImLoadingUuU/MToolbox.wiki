@@ -36,6 +36,27 @@ Each object in the "objects" Array need a Object
  * width,height - Image Width
 * URL - Only for Images (Image URL)
 
+# ImageLayer
+```json
+"objects": [
+  {
+   "type": "text",
+   "x": "30",
+   "y": "30",
+  
+   "text": "Im cute",
+   "font": "20px Roboto"
+  },
+    {
+   "type": "text",
+   "x": "30",
+   "y": "40",
+   "text": "Do you agree",
+   "font": "10px Roboto"
+  }
+ ]
+```
+`Im cute` is First,so `Im cute` < `Do you agree`
 # Example 
 ```json
 {
