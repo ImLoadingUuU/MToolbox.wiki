@@ -30,6 +30,7 @@ Each object in the "objects" Array need a Object
  * X,Y - Position
  * Font - `<Font Size>`px `<Font Name>`
  * Text - Text
+ * fillStyle - Text Color
  ### Images
 * x,y - Position
  * width,height - Image Width
