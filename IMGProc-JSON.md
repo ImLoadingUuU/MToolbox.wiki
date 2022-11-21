@@ -1,3 +1,4 @@
+# Intro
 In IMGProc JSON, you must create an Array called "objects".
 Each object in the "objects" Array need a Object 
 ```json
