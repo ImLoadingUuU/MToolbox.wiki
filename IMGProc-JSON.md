@@ -1,6 +1,21 @@
 # Intro
 In IMGProc JSON, you must create an Array called "objects".
 Each object in the "objects" Array need a Object 
+## Image Options
+```json
+ {
+  "x": 500,
+  "y": 100,
+  "objects": []
+  "useDataURL": false,
+ }
+```
+* `useDataURL` return Base64 Encode Image, can `<img src="URL"> </img>`
+* `x,y` size
+* `objects` Object to add Into Images(Text,Images,etc.) 
+
+## Object Options
+
 ```json
   {
    "type": "text",
@@ -15,16 +30,19 @@ Each object in the "objects" Array need a Object
  * Font - `<Font Size>`px `<Font Name>`
  * URL - Only for Images (Image URL)
 
+
 # Example 
 ```json
 {
  "x": 500,
  "y": 100,
+"useDataURL": true,
  "objects": [
   {
    "type": "text",
    "x": "30",
    "y": "30",
+  
    "text": "Im cute",
    "font": "20px Roboto"
   },
