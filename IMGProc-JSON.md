@@ -25,11 +25,15 @@ Each object in the "objects" Array need a Object
    "font": "20px Roboto"
    },
 ```
- * Type - Text / Images
+* Type - Text / Images
+### Text
  * X,Y - Position
  * Font - `<Font Size>`px `<Font Name>`
- * URL - Only for Images (Image URL)
-
+ * Text - Text
+ ### Images
+* x,y - Position
+ * width,height - Image Width
+* URL - Only for Images (Image URL)
 
 # Example 
 ```json
